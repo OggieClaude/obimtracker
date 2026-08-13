@@ -1,0 +1,10 @@
+# Environment / tajne — NIKAD ne commitovati
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
